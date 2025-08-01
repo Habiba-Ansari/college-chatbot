@@ -134,6 +134,38 @@ faqs = [
 
     ("Are original documents required for admission?",
      "🗂️ Yes, original documents will be verified during physical reporting.\nScanned copies must be uploaded online first.\n🛑 Incomplete or fake documents may lead to rejection."),
+
+        # Exams, results, and timetable
+    ("Where can I check my exam timetable?", 
+     "📅 Please select your **Department** and **Year** to get the exact timetable.\n\nTimetables are usually posted here:\n➡️ https://www.ruiacollege.edu/examinations\nAlso check the 📱 *Ruia Diary* app for real-time updates."),
+
+    ("How do I check my semester result?", 
+     "📊 Results are uploaded on the student portal:\n➡️ https://student.ruiacollege.edu/login\nLogin with your credentials and go to 'Results' section.\nYou can also view result updates on the *Ruia Diary* app."),
+
+    ("Where is the academic calendar?", 
+     "📆 The academic calendar is available at:\n➡️ https://www.ruiacollege.edu/calendar\nIt includes exam dates, semester breaks, and key academic deadlines.\n📱 Also check the *Ruia Diary* app for the latest updates."),
+
+    ("What is the exam pattern or rules?", 
+     "📝 Exams follow university guidelines. Most theory papers are 100 marks (80 written + 20 internals).\n\n⏳ Minimum passing marks: 40%\n📋 Carry your ID and hall ticket.\nNo cheating or malpractice allowed.\nRead more: https://www.ruiacollege.edu/examinations"),
+
+    # Train & Bus concessions
+    ("How can I get a train concession?", 
+     "🚆 Train concession forms are available in the college office.\nYou’ll need:\n- Admission Receipt\n- College ID Card\n- Recent Passport-size Photo\nSubmit the filled form to the railway counter.\nAsk office staff for specific instructions."),
+
+    ("Can I get a bus pass as a student?", 
+     "🚌 Yes, students can apply for bus concessions.\nCollect the form from the office, attach your fee receipt and ID card, and submit it to the transport office or the BEST app if online.\nCheck with the admin staff for assistance."),
+
+    # Basic college rules
+    ("What are the basic rules in Ruia College?", 
+     "📌 General College Rules:\n- 📵 No mobile phone use in classrooms\n- 🎓 75% attendance mandatory per subject\n- 🕒 Be punctual for lectures\n- 🚫 Ragging is strictly prohibited\n- 🪪 Always carry your valid college ID card"),
+
+    # Student Clubs
+    ("What student clubs are available at Ruia College?", 
+     "🎉 Ruia College offers a variety of student-run clubs:\n\n- 🎭 Drama Club\n- 🎨 Arts Circle\n- 🎵 Music Club\n- 📸 Photography Club\n- 💃 Dance & Cultural Cell\n- 🧠 Literary Club\n- 🧬 Science Association\n- 🧑‍⚕️ Crisis Management Cell (CMC)\n- 🇮🇳 NSS (National Service Scheme)\n- 🪖 NCC (National Cadet Corps)\n- 🕉️ RSS (Ramnarain Social Services)\n\nCheck announcements on https://www.ruiacollege.edu/student-life/clubs or the college notice boards."),
+
+    ("How can I join student clubs or NSS/NCC?", 
+     "📝 To join clubs like NSS, NCC, or Fine Arts, look out for registration announcements on:\n➡️ College notice boards\n➡️ https://www.ruiacollege.edu/student-life/clubs\nMost clubs conduct orientations and basic selection rounds."),
+
 ]
 
 # Insert all questions
