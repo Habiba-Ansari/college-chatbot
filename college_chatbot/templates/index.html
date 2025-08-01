@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Chatbot</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="main-layout">
+    
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>CollegeBot</h2>
+      <ul>
+        <li>Dashboard</li>
+        <li>Chat</li>
+        <li>Admissions</li>
+        <li>Help</li>
+        <li>Settings</li>
+      </ul>
+    </div>
+
+    <!-- Chat Container -->
+    <div class="chat-area">
+      <h1>Welcome to Ruia CollegeBot</h1>
+      <p class="subtext">Ask me anything about your college!</p>
+      <div id="chat-box" class="chat-box"></div>
+      <div class="input-area">
+        <input type="text" id="user-input" placeholder="Type your question..." autofocus />
+        <button onclick="sendMessage()">Send</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+  const input = document.getElementById('user-input');
+  const chatBox = document.getElementById('chat-box');
+
+  input.focus();
+
+  async function sendMessage() {
+    const message = input.value.trim();
+    if (!message) return;
+
+    chatBox.innerHTML += `
+      <div class='user-msg'>
+        <span class='icon'>👤</span>
+        <span class='msg-text'>${message}</span>
+      </div>`;
+
+    const res = await fetch('/get', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ message })
+    });
+
+    const data = await res.json();
+    chatBox.innerHTML += `
+      <div class='bot-msg'>
+        <span class='icon'>🤖</span>
+        <span class='msg-text'>${data.reply}</span>
+      </div>`;
+
+    input.value = "";
+    chatBox.scrollTop = chatBox.scrollHeight;
+    input.focus();
+  }
+
+  input.addEventListener("keydown", function (e) {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      sendMessage();
+    }
+  });
+</script>
+
+</body>
+</html>
